@@ -53,23 +53,17 @@ The implementation highlights core embedded system concepts such as ADC (Analog-
 5. Package data for transmission
 6. Send data via serial communication
 7. Repeat continuously using timer interrupts
-
 ---
+## 📊 Block Diagram
 
-## 🧩 Project Structure
+![Block Diagram](blockdiagram/projblkdia.jpg)
+![Block Diagram](blockdiagram/software block.png)
 
-```
-embedded-control-system/
-│── src/
-│   └── main.c
-│── docs/
-│   ├── flowchart.png
-│   └── block_diagram.png
-│── README.md
-│── .gitignore
-```
+## 🖼️Setup
 
----
+![Output](images/handle.png)
+![Output](images/rcws.png)
+![Output](images/tms.png)
 
 ## 📊 Applications
 
